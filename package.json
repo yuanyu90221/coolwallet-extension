@@ -40,7 +40,7 @@
     "gulp-rename": "^1.2.2",
     "gulp-sass": "^5.1.0",
     "gulp-sequence": "^1.0.0",
-    "html-loader": "^0.5.5",
+    "html-loader": "^5.1.0",
     "html-webpack-plugin": "^5.5.0",
     "mkdirp": "^0.5.6",
     "postcss-loader": "^7.0.1",
